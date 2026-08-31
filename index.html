@@ -297,6 +297,30 @@
     
     <!-- زرار الواتساب الثابت -->
     <a href="https://wa.me/201095942001" class="whatsapp-btn" target="_blank">تواصل واتساب</a>
+    <script>
+  // 1. منع الكليك يمين (Inspect)
+  document.addEventListener('contextmenu', function (e) {
+    e.preventDefault();
+  });
+
+  // 2. منع أزرار F12 واختصارات الفحص
+  document.addEventListener('keydown', function (e) {
+    // منع F12
+    if (e.key === 'F12' || e.keyCode === 123) {
+      e.preventDefault();
+    }
+    // منع Ctrl + Shift + I (Inspector)
+    // منع Ctrl + Shift + J (Console)
+    // منع Ctrl + Shift + C (Element Selector)
+    if (e.ctrlKey && e.shiftKey && ['I', 'i', 'J', 'j', 'C', 'c'].includes(e.key)) {
+      e.preventDefault();
+    }
+    // منع Ctrl + U (عرض سورس الكود)
+    if (e.ctrlKey && (e.key === 'U' || e.key === 'u')) {
+      e.preventDefault();
+    }
+  });
+</script>
 
 </body>
 </html>
