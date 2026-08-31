@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأيمان للإضاءة | للنجف والأباليك</title>
+    <style>
+        /* إعدادات عامة */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        
+        /* الرأس والقائمة */
+        header {
+            background-color: #1a1a1a;
+            color: #d4af37;
+            padding: 20px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        /* الواجهة الرئيسية */
+        .hero {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        /* قسم من نحن */
+        .about-section {
+            padding: 40px 20px;
+            text-align: center;
+            background-color: #fff;
+        }
+        .about-section p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        /* قسم المنتجات */
+        .products-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        /* لون مختلف خفيف عشان يفصل بين الأقسام */
+        #abaleek {
+            background-color: #fff; 
+        }
+        
+        .products-section h2 {
+            margin-bottom: 30px;
+            color: #1a1a1a;
+            font-size: 2em;
+        }
+        .grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 1px solid #eee;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #fff;
+            border-radius: 4px;
+        }
+        .card h3 {
+            color: #d4af37;
+            margin: 15px 0 10px;
+        }
+        
+        /* زرار الطلب */
+        .card .order-btn {
+            background-color: #1a1a1a;
+            color: #d4af37;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 1em;
+            width: 100%;
+            display: inline-block;
+            box-sizing: border-box;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .card .order-btn:hover {
+            background-color: #d4af37;
+            color: #1a1a1a;
+        }
+
+        /* زرار الواتساب العايم */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>الإيمان للإضاءة</h1>
+        <nav>
+            <a href="#hero">الرئيسية</a>
+            <a href="#about">من نحن</a>
+            <a href="#najaf">النجف</a>
+            <a href="#abaleek">الأباليك</a>
+            <a href="#olakat">العلاقات</a>
+        </nav>
+    </header>
+
+    <div id="hero" class="hero">
+        <h2>أضف لمسة من الفخامة لمنزلك</h2>
+        <p>أحدث تشكيلات النجف والأباليك الكلاسيكية والمودرن بأسعار تنافسية من الإيمان للإضاءة</p>
+    </div>
+
+    <div id="about" class="about-section">
+        <h2>من نحن</h2>
+        <p>في "الإيمان للإضاءة"، نحن متخصصون في توريد وبيع أحدث أشكال النجف، الأباليك، والعلاقات الديكورية. بنهتم بأدق التفاصيل عشان نوفرلك إضاءة مش بس بتنور بيتك، دي كمان بتضيفله شياكة وفخامة تناسب ذوقك سواء كان كلاسيك أو مودرن.</p>
+    </div>
+
+    <!-- قسم النجف -->
+    <div id="najaf" class="products-section">
+        <h2>تشكيلة النجف</h2>
+        <div class="grid">
+            <!-- منتج نجفة -->
+            <div class="card">
+                <img src="najafa.png" alt="نجفة">
+                <h3>نجفة سقف ليد مودرن</h3>
+                <p>نجفة شيك جداً بتصميم عصري، مثالية للريسبشن وتوفر إضاءة قوية ومريحة للعين.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (نجفة سقف ليد مودرن) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+            <!-- تقدر تنسخ الكارت ده وتحط نجف تاني تحته هنا -->
+            <div class="card">
+                <img src="najafa1.jpg" alt="نجفة">
+                <h3>نجفة سقف ليد مودرن</h3>
+                <p>نجفة شيك جداً بتصميم عصري، مثالية للريسبشن وتوفر إضاءة قوية ومريحة للعين.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (نجفة سقف ليد مودرن) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم الأباليك -->
+    <div id="abaleek" class="products-section">
+        <h2>أحدث الأباليك</h2>
+        <div class="grid">
+            <!-- منتج أبليك -->
+            <div class="card">
+                <img src="apalek.jpeg" alt="أبليك">
+                <h3>أبليك حائط كلاسيك</h3>
+                <p>أبليك نحاسي بتصميم كلاسيكي فخم، يضيف لمسة دافئة للممرات وغرف النوم.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (أبليك حائط كلاسيك) وعايز أطلبه" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+            <!-- تقدر تنسخ الكارت ده وتحط أباليك تانية تحته هنا -->
+             <div class="card">
+                <img src="apalek2.jpg" alt="أبليك">
+                <h3>أبليك كريستال فاخر</h3>
+                <p>أبليك شيك جداً بتصميم عصري، مثالية للغرف وتوفر إضاءة قوية ومريحة للعين.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (نجفة سقف ليد مودرن) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+            <div class="card">
+                <img src="apalek1.jpg" alt="نجفة">
+                <h3>أبليك كريستال فاخر</h3>
+                <p>أبليك كريستالي بتصميم كلاسيكي فخم، يضيف لمسة دافئة للممرات وغرف النوم.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (نجفة سقف ليد مودرن) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم العلاقات -->
+    <div id="olakat" class="products-section">
+        <h2>علاقات السقف</h2>
+        <div class="grid">
+            <!-- منتج علاقة -->
+            <div class="card">
+                <img src="taalek.jpeg" alt="علاقة">
+                <h3>علاقة سقف ديكورية</h3>
+                <p>علاقة إضاءة نازلة ستايل صناعي، مناسبة جداً فوق غرف السفرة والمطابخ المفتوحة.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (علاقة سقف ديكورية) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+            <!-- تقدر تنسخ الكارت ده وتحط علاقات تانية تحته هنا -->
+            <div class="card">
+                <img src="taalek1.jpg" alt="نجفة">
+                <h3>  مصابيح سقف عصرية للجزيرة </h3>
+                </p>مصباح معلق من شريط ألومنيوم مع غطاء أكريليك أسطواني فقاعي، مصباح معلق أنبوبي طويل برأس واحد،.</p>
+                <a href="https://wa.me/201095942001?text=أهلاً، أنا مهتم بـ (نجفة سقف ليد مودرن) وعايز أطلبها" class="order-btn" target="_blank">اطلب الآن</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 الأيمان للإضاءة</p>
+    </footer>
+    
+    <!-- زرار الواتساب الثابت -->
+    <a href="https://wa.me/201095942001" class="whatsapp-btn" target="_blank">تواصل واتساب</a>
+
+</body>
+</html>
